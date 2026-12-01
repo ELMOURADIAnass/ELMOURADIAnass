@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://visitor-badge.laobi.icu/badge?page_id=Aymane-cyber.Aymane-cyber" align="right" />
+<img src="https://visitor-badge.laobi.icu/badge?page_id=ELMOURADIAnass.ELMOURADIAnass" align="right" />
 
 
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=3500&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Hello+World!+%F0%9F%91%8B;I'm+EL+MOURADI+ANASS;Web+Developer+%7C+Mobile+Developer;Flutter+%26+Dart+Enthusiast;Always+Building+%2C+Always+Learning+%F0%9F%9A%80)](https://github.com/Aymane-cyber)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=3500&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Hello+World!+%F0%9F%91%8B;I'm+EL+MOURADI+ANASS;Web+Developer+%7C+Mobile+Developer;Flutter+%26+Dart+Enthusiast;Always+Building+%2C+Always+Learning+%F0%9F%9A%80)](https://github.com/ELMOURADIAnass)
 
 </div>
 
@@ -96,15 +96,15 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Aymane-cyber&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12&rank_icon=github&count_private=true" height="180"/>
+<img src="https://github-readme-stats.vercel.app/api?username=ELMOURADIAnass&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12&rank_icon=github&count_private=true" height="180"/>
 &nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aymane-cyber&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" height="180"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ELMOURADIAnass&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" height="180"/>
 
 </div>
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=Aymane-cyber&theme=tokyonight&hide_border=true&border_radius=12&date_format=j%20M%5B%20Y%5D" height="160"/>
+<img src="https://streak-stats.demolab.com?user=ELMOURADIAnass&theme=tokyonight&hide_border=true&border_radius=12&date_format=j%20M%5B%20Y%5D" height="160"/>
 
 </div>
 
@@ -114,7 +114,7 @@
 
 <div align="center">
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Aymane-cyber&theme=tokyo-night&hide_border=true&radius=8&area=true)](https://github.com/Aymane-cyber)
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=ELMOURADIAnass&theme=tokyo-night&hide_border=true&radius=8&area=true)](https://github.com/ELMOURADIAnass)
 
 </div>
 
@@ -138,7 +138,7 @@
 
 <div align="center">
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=Aymane-cyber&theme=tokyonight&no-frame=true&margin-w=6&column=7)](https://github.com/Aymane-cyber)
+[![trophy](https://github-profile-trophy.vercel.app/?username=ELMOURADIAnass&theme=tokyonight&no-frame=true&margin-w=6&column=7)](https://github.com/ELMOURADIAnass)
 
 </div>
 
@@ -148,7 +148,7 @@
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-@Aymane--cyber-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Aymane-cyber)
+[![GitHub](https://img.shields.io/badge/GitHub-@ELMOURADIAnass-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ELMOURADIAnass)
 [![Gmail](https://img.shields.io/badge/Gmail-elmouradianass@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:elmouradianass@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-@anass__elmouradi-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/anass_elmouradi)
 
@@ -160,6 +160,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0057ff,100:00f7ff&height=130&section=footer&text=Thanks+for+visiting!+%F0%9F%91%8B&fontSize=22&fontColor=ffffff&fontAlignY=65&animation=fadeIn" />
 
-**⭐ From [EL MOURADI ANASS](https://github.com/Aymane-cyber) — Built with ❤️ from Morocco 🇲🇦**
+**⭐ From [EL MOURADI ANASS](https://github.com/ELMOURADIAnass) — Built with ❤️ from Morocco 🇲🇦**
 
 </div>
